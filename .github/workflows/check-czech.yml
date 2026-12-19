@@ -1,0 +1,33 @@
+name: Czech localization check
+
+on:
+  push:
+    branches: [translation/czech]
+    paths:
+      - "core/locale/src/main/res/values/strings.xml"
+      - "core/locale/src/main/res/values-cs-rCZ/strings.xml"
+      - "scripts/check_locale.py"
+      - ".github/workflows/check-czech.yml"
+  pull_request:
+    paths:
+      - "core/locale/src/main/res/values/strings.xml"
+      - "core/locale/src/main/res/values-cs-rCZ/strings.xml"
+      - "scripts/check_locale.py"
+      - ".github/workflows/check-czech.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Czech localization
+        run: python scripts/check_locale.py
