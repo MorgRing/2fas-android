@@ -56,16 +56,29 @@ def main():
         if source.tag != target.tag:
             errors.append(f"{name}: typ zdroje {source.tag} neodpovídá {target.tag}")
             continue
-        if placeholders(source) != placeholders(target):
-            errors.append(
-                f"{name}: placeholdery nesouhlasí "
-                f"(EN {dict(placeholders(source))}, CS {dict(placeholders(target))})"
-            )
+        if source.tag == "string":
+            if placeholders(source) != placeholders(target):
+                errors.append(
+                    f"{name}: placeholdery nesouhlasí "
+                    f"(EN {dict(placeholders(source))}, CS {dict(placeholders(target))})"
+                )
         if source.tag == "plurals":
-            en_items = {x.attrib.get("quantity") for x in source.findall("item")}
-            cs_items = {x.attrib.get("quantity") for x in target.findall("item")}
-            if en_items != cs_items:
-                errors.append(f"{name}: kategorie plurálu nesouhlasí (EN {en_items}, CS {cs_items})")
+            en_items = {x.attrib.get("quantity"): x for x in source.findall("item")}
+            cs_items = {x.attrib.get("quantity"): x for x in target.findall("item")}
+            # Android plural categories are locale-specific. Czech legitimately
+            # uses one/few/other while English commonly uses one/other.
+            if not {"one", "other"}.issubset(cs_items):
+                errors.append(f"{name}: český plurál musí obsahovat kategorie one a other")
+            for quantity, target_item in cs_items.items():
+                reference_item = en_items.get(quantity) or en_items.get("other")
+                if reference_item is None:
+                    errors.append(f"{name}: nelze ověřit kategorii plurálu {quantity}")
+                    continue
+                if placeholders(reference_item) != placeholders(target_item):
+                    errors.append(
+                        f"{name}[{quantity}]: placeholdery nesouhlasí "
+                        f"(EN {dict(placeholders(reference_item))}, CS {dict(placeholders(target_item))})"
+                    )
 
     print(f"Anglický originál: {len(en)} položek")
     print(f"Český překlad:     {len(cs)} položek")
