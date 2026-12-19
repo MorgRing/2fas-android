@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pracovní česká lokalizace. Soubor zatím není kompletní. -->
+
+    <string name="periodic_notification_tips">Jsme rádi, že používáte 2FAS! 🌟 Věnujte chvíli objevování užitečných tipů a triků 🛠️, které vám pomohou ještě lépe zabezpečit vaše účty 🔒.</string>
+    <string name="periodic_notification_backup">Zapněte zálohování a synchronizaci 2FAS, abyste nikdy neztratili přístup ke svým účtům, ani když přijdete o telefon. Pro klid na duši stačí jediné klepnutí! 🔐📱</string>
+    <string name="periodic_notification_browser_extension">Urychlete přihlašování pomocí rozšíření 2FAS pro prohlížeč! 🚀 Stáhněte si ho a užijte si rychlejší a pohodlnější ověřování. 🌐✨</string>
+    <string name="periodic_notification_donate">Děkujeme za podporu aplikace 2FAS! 🌟 Pokud vám aplikace pomáhá, zvažte příspěvek na její další vývoj a zabezpečení vašeho digitálního světa. Každý příspěvek se počítá! 🙏💙</string>
+    <string name="widget__placeholder">Zástupný text</string>
+    <string name="widget__size_not_supported">Tato velikost zatím není podporována.</string>
+    <string name="widget__settings_description">Vyberte služby, které chcete zobrazovat ve widgetu. Pokud nejsou k dispozici žádné služby, zkontrolujte, zda máte widgety zapnuté v nastavení aplikace.</string>
+    <string name="widget__service_icon">Ikona služby</string>
+    <string name="widget__not_enabled">Funkce widgetů není v nastavení aplikace 2FAS zapnutá.</string>
+    <string name="widget__not_enabled_no_services">Funkce widgetů není v nastavení aplikace 2FAS zapnutá a v aplikaci nejsou žádné služby, které by bylo možné vybrat.</string>
+    <string name="widget__no_services">V aplikaci nejsou žádné služby, které by bylo možné vybrat.</string>
+    <string name="widget__select_service_intent_description">Vyberte službu, kterou chcete zobrazit ve widgetu 2FAS.</string>
+    <string name="widget__my_secured_account">Můj zabezpečený účet</string>
+    <string name="widget__token">Token</string>
+    <string name="watch__intro">Aplikace 2FAS pro watchOS doplňuje mobilní aplikaci 2FAS Auth.\n\nZobrazuje tokeny zálohované pomocí synchronizace s iCloudem.</string>
+    <string name="tokens__hotp_not_supported">Služby HOTP zatím nejsou podporovány.</string>
+    <string name="tokens__favorite_services">Oblíbené služby</string>
+    <string name="security__enter_new_pin_short">Zadejte nový PIN</string>
+    <string name="security__repeat_new_pin_short">Zopakujte nový PIN</string>
+    <string name="commons__success">Úspěch</string>
+    <string name="security__enter_pin_short">Zadejte PIN</string>
+    <string name="settings__sort_tokens">Řadit tokeny</string>
+    <string name="appleWatch__installation_info_title">Instalace 2FAS Auth na Apple Watch</string>
+    <string name="appleWatch__installation_first_step">Nainstalujte 2FAS Auth pomocí aplikace Watch.</string>
+    <string name="appleWatch__installation_first_step_link">Otevřít aplikaci Watch</string>
+    <string name="appleWatch__installation_second_step">Zkontrolujte, zda máte zapnutou synchronizaci s iCloudem.</string>
+    <string name="appleWatch__installation_second_step_link">Přejít do nastavení zálohy 2FAS</string>
+    <string name="settings__apple_watch">Apple Watch</string>
+    <string name="widget__no_selected_services">Podržením vyberte službu a aktivujte widget…</string>
+    <string name="widget__reveal_tokens_long_message">Zobrazit tokeny 2FAS na 60 sekund</string>
+    <string name="widget__reveal_tokens_short_message">Zobrazit na 60 sekund</string>
+    <string name="settings__show_error_details">Zobrazit podrobnosti o chybě</string>
+    <string name="tokens__show_qr_code">QR kód služby</string>
+    <string name="tokens__show_service_qr_setup_lock">Služba je chráněna. Chcete-li zobrazit QR kód, nastavte si PIN nebo biometrické uzamčení.</string>
+    <string name="tokens__copy_uri">Kopírovat URI</string>
+    <string name="backup__cloud_encrypted_user">iCloud je šifrován vlastním heslem. Zadejte heslo a zapněte synchronizaci.</string>
+    <string name="backup__cloud_encrypted_system">iCloud je šifrován systémovým klíčem. Zkontrolujte, zda máte zapnutou Klíčenku na iCloudu.</string>
+    <string name="backup__synced">Synchronizováno</string>
+    <string name="backup__checking">Probíhá kontrola…</string>
+    <string name="backup__sync_disabled">Synchronizace je vypnutá.</string>
+    <string name="backup__sync_not_available">Synchronizace není dostupná: %s</string>
+    <string name="backup__watch_pairing_title">Propojení s Apple Watch</string>
+    <string name="backup__watch_pairing_description">Chcete propojit Apple Watch se zálohou na iCloudu? Zadejte název zařízení:</string>
+    <string name="backup__watch_pairing_default_name">Apple Watch</string>
+    <string name="backup__watch_pairing_action">Propojit zařízení</string>
+    <string name="backup__watch_pairing_error">Zařízení Apple Watch se nyní nepodařilo propojit. Zkontrolujte, zda je zálohování na iCloudu zapnuté a synchronizované pomocí hesla.</string>
+
+    <string name="backup__cloud_error_title">Chyba cloudové zálohy</string>
+    <string name="backup__cloud_error_missing_system_key_content">Zálohu na iCloudu nelze dešifrovat, protože nebyl nalezen systémový klíč. Zkontrolujte, zda je synchronizace Klíčenky na iCloudu zapnutá a správně funguje. Pokud máte kopii systémového klíče použitého k vytvoření zálohy, můžete ho ručně importovat v části Pokročilé nastavení. Zálohu můžete také smazat a začít znovu.</string>
+    <string name="backup__cloud_error_mismatch_key_content">Cloudovou zálohu nelze dešifrovat, protože je zašifrovaná systémovým klíčem, ale vy používáte vlastní heslo. Chcete způsob šifrování změnit?</string>
+    <string name="backup__cloud_error_new_version_content">Nelze synchronizovat cloudovou zálohu, protože byla převedena na novější verzi aplikace. Chcete-li zálohu nadále používat, aktualizujte aplikaci.</string>
+    <string name="backup__enter_cloud_backup_password_title">Zadejte heslo ke cloudové záloze</string>
+    <string name="backup__enter_password_description">Záloha na iCloudu je šifrovaná vaším heslem. Zadejte ho, abyste mohli zapnout synchronizaci.</string>
+    <string name="backup__enter_password_failure">Chyba! %s</string>
+    <string name="backup__enter_password_wrong_password">Nesprávné heslo! Zkuste to znovu. Zkontrolujte také, zda je zapnutá Klíčenka na iCloudu, případně ručně importujte potřebné klíče ze zařízení, na kterém byla tato záloha vytvořena.</string>
+    <string name="backup__migration_title">Probíhá aktualizace</string>
+    <string name="backup__migration_subtitle">Čekejte prosím…</string>
+    <string name="backup__migration_description">Aktualizujeme aplikaci, abychom vám mohli nabídnout nové bezpečnostní funkce.</string>
+    <string name="commons__success_ex">Úspěch!</string>
+    <string name="backup__encryption_type">Typ šifrování</string>
+    <string name="backup__encryption_select">Vybrat typ šifrování</string>
+    <string name="backup__encryption_enter_password">Zadat heslo</string>
+    <string name="backup__encryption_change_password">Změnit heslo</string>
+    <string name="backup__encryption_password_description">Toto heslo slouží k šifrování vašich dat. Pokud ho ztratíte, nebude možné data z iCloudové zálohy obnovit.</string>
+    <string name="backup__encryption_change_title">Změnit způsob šifrování</string>
+    <string name="backup__encryption_method_footer">Vyberte systémový klíč nebo vlastní heslo.</string>
+    <string name="backup__manage_paired_watches_title">Správa propojených Apple Watch</string>
+    <string name="backup__manage_paired_watches_footer">Přidávejte, odebírejte nebo přejmenovávejte synchronizované Apple Watch.</string>
+    <string name="backup__manage_paired_watches_rename_title">Přejmenovat Apple Watch</string>
+    <string name="backup__manage_paired_watches_rename_description">Zadejte nový název zařízení.</string>
+    <string name="backup__manage_paired_watches_rename_action">Přejmenovat</string>
+    <string name="backup__manage_paired_watches_title_short">Apple Watch</string>
+    <string name="backup__manage_paired_watches_empty_list">Seznam je prázdný. Propojte Apple Watch pomocí tlačítka +.</string>
+    <string name="backup__manage_paired_watches_syncing">Probíhá synchronizace cloudové zálohy…</string>
+    <string name="backup__watch_pair_title">Propojení Apple Watch</string>
+    <string name="backup__watch_pair_description">V aplikaci 2FAS Auth na iPhonu nebo iPadu otevřete nastavení zálohy 2FAS a přejděte do části „Správa propojených Apple Watch“. Tato možnost se zobrazí, pokud je záloha synchronizovaná. Naskenujte tam zobrazený QR kód.</string>
+    <string name="backup__watch_pair_qr_error">Při vytváření QR kódu došlo k chybě.</string>
+    <string name="backup__cloud_switch_system_key">Přepnout na systémový klíč</string>
+    <string name="backup__cloud_turn_backup_off">Vypnout cloudovou zálohu</string>
+    <string name="commons__apply">Použít</string>
+    <string name="backup__state">Stav:</string>
+    <string name="backup__check_password">Zkontrolovat heslo</string>
+    <string name="backup__missing_system_key">Chybí systémový klíč</string>
+    <string name="backup__system_key">Systémový klíč</string>
+    <string name="backup__custom_password">Vlastní heslo</string>
+    <string name="commons__options_title">Možnosti</string>
+    <string name="tokens__copy_secret">Kopírovat tajný klíč</string>
+    <string name="tokens__copy_link">Kopírovat odkaz OTPAuth</string>
+    <string name="notifications__link_copied">Odkaz zkopírován</string>
+    <string name="tokens__qr_code_show">Zobrazit QR kód služby</string>
+    <string name="tokens__qr_code_share">Sdílet QR kód služby</string>
+
+    <string name="settings_open_twofass_appstore">Nainstalovat 2FAS Pass</string>
+    <string name="settings_open_twofass">Otevřít 2FAS Pass</string>
+    <string name="settings_manage_passwords_title">Správa hesel</string>
+    <string name="quick_setup_drive_sync_title">Synchronizace trezoru</string>
+    <string name="quick_setup_drive_sync_description">Bezpečně synchronizujte svá data pomocí Google Drive pro případ ztráty nebo poškození zařízení.</string>
+    <string name="commons__file_creation_error">Vytvoření souboru se nezdařilo.</string>
+    <string name="settings__export_pin_needed">Vaše tajné klíče jsou chráněné. Chcete-li je exportovat, nastavte si PIN nebo biometrické uzamčení.</string>
+    <string name="settings__export_title_tokens">Export tokenů</string>
+    <string name="settings__export_title_qr_codes">Export QR kódů</string>
+    <string name="settings__export_title_options">Možnosti exportu</string>
+    <string name="settings__export_options_save_file">Uložit soubor OTPAuth</string>
+    <string name="settings__export_options_export_qr_codes">Exportovat QR kódy</string>
+    <string name="settings__export_options_footer">Vyberte způsob, jakým chcete exportovat své tokeny.</string>
+
+    <plurals name="past_duration_seconds">
+        <item quantity="one">před chvílí</item>
+        <item quantity="few">před chvílí</item>
+        <item quantity="other">před chvílí</item>
+    </plurals>
+    <plurals name="past_duration_minutes">
+        <item quantity="one">před %d minutou</item>
+        <item quantity="few">před %d minutami</item>
+        <item quantity="other">před %d minutami</item>
+    </plurals>
+    <plurals name="past_duration_hours">
+        <item quantity="one">před %d hodinou</item>
+        <item quantity="few">před %d hodinami</item>
+        <item quantity="other">před %d hodinami</item>
+    </plurals>
+    <plurals name="past_duration_days">
+        <item quantity="one">před %d dnem</item>
+        <item quantity="few">před %d dny</item>
+        <item quantity="other">před %d dny</item>
+    </plurals>
+    <plurals name="past_duration_weeks">
+        <item quantity="one">před %d týdnem</item>
+        <item quantity="few">před %d týdny</item>
+        <item quantity="other">před %d týdny</item>
+    </plurals>
+    <plurals name="past_duration_months">
+        <item quantity="one">před %d měsícem</item>
+        <item quantity="few">před %d měsíci</item>
+        <item quantity="other">před %d měsíci</item>
+    </plurals>
+</resources>
