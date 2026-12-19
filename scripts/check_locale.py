@@ -70,7 +70,9 @@ def main():
             if not {"one", "other"}.issubset(cs_items):
                 errors.append(f"{name}: český plurál musí obsahovat kategorie one a other")
             for quantity, target_item in cs_items.items():
-                reference_item = en_items.get(quantity) or en_items.get("other")
+                reference_item = en_items.get(quantity)
+                if reference_item is None:
+                    reference_item = en_items.get("other")
                 if reference_item is None:
                     errors.append(f"{name}: nelze ověřit kategorii plurálu {quantity}")
                     continue
