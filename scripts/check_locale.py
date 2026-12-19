@@ -9,8 +9,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 EN = ROOT / "core/locale/src/main/res/values/strings.xml"
 CS = ROOT / "core/locale/src/main/res/values-cs-rCZ/strings.xml"
-PLACEHOLDER = re.compile(r"%(?:\d+\\$)?[sd]")
-ANDROID_FORMAT = re.compile(r"%(?:\d+\\$)?[sd]")
+PLACEHOLDER = re.compile(r"%(?:\d+\$)?[sd]")
 
 def load(path):
     try:
